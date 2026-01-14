@@ -1,1 +1,1 @@
-Mi primer proyecto con Git
+Aprendiendo control de versiones 
